@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-09T15:58:12Z",
+ "genere": "2026-12-10T17:45:14Z",
  "anomalies": [
   {
    "fichier": "brut/Dashboards pev supervision.csv",
@@ -41512,8 +41512,42 @@
    "type": "matrice_non_reconnue"
   },
   {
-   "fichier": "brut/DRH/DONNEES RH.xlsx",
-   "type": "periode_indetectable"
+   "fichier": "brut/DRH/202608_SynergieSahel_RH_Donnees-RH_v1.xlsx",
+   "feuille": "RH_Eff par Province",
+   "source": "DRH",
+   "periode": "2026-08",
+   "type": "province_inconnue",
+   "libelle": "CHU-ATC"
+  },
+  {
+   "fichier": "brut/DRH/202608_SynergieSahel_RH_Donnees-RH_v1.xlsx",
+   "feuille": "RH_Eff par Province",
+   "source": "DRH",
+   "periode": "2026-08",
+   "type": "province_inconnue",
+   "libelle": "CHU-RN"
+  },
+  {
+   "fichier": "brut/DRH/202608_SynergieSahel_RH_Donnees-RH_v1.xlsx",
+   "feuille": "RH_Eff par Province",
+   "source": "DRH",
+   "periode": "2026-08",
+   "type": "province_inconnue",
+   "libelle": "Total général"
+  },
+  {
+   "fichier": "brut/DRH/202608_SynergieSahel_RH_Donnees-RH_v1.xlsx",
+   "feuille": "RH_Agents en Formation",
+   "source": "DRH",
+   "periode": "2026-08",
+   "type": "matrice_non_reconnue"
+  },
+  {
+   "fichier": "brut/DRH/202608_SynergieSahel_RH_Donnees-RH_v1.xlsx",
+   "feuille": "Feuil3",
+   "source": "DRH",
+   "periode": "2026-08",
+   "type": "matrice_non_reconnue"
   },
   {
    "fichier": "brut/DGPML/Medicaments essentiels.csv",
